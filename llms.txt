@@ -1,0 +1,45 @@
+# Quillon
+
+> Demo project: Quillon, a fictional security company. Round-the-clock monitoring, analyst-led response, vulnerability ranking and audit evidence for mid-sized teams.
+
+## About
+
+Fictional managed detection and response company, built as a portfolio demo. Not a real security service.
+
+## Services and prices
+
+- Core plan: Monitoring for endpoints, email and sign-ins with weekly reports. Example price.
+- Response plan: Core plus 24/7 analyst triage and pre-approved containment. Example price.
+- Complete plan: Response plus vulnerability scans, audit evidence packs and a named analyst. Example price.
+
+## Contact
+
+- Email: hello@quillon.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/quillon/): Quillon: threat monitoring and response for companies of 50 to 500 people
+- [About Quillon | Quillon](https://souwerop-lab.github.io/quillon/about.html)
+- [Why 31 alerts beat 4,000 | Quillon](https://souwerop-lab.github.io/quillon/article-alert-fatigue.html)
+- [Audit evidence without the panic | Quillon](https://souwerop-lab.github.io/quillon/article-audit-evidence.html)
+- [Seven questions to ask any managed detection provider | Quillon](https://souwerop-lab.github.io/quillon/article-choosing-an-mdr.html)
+- [The first hour of an incident: who does what | Quillon](https://souwerop-lab.github.io/quillon/article-first-hour-of-an-incident.html)
+- [The forwarding rule nobody looks at | Quillon](https://souwerop-lab.github.io/quillon/article-mailbox-rules.html)
+- [A 90-minute ransomware readiness checklist for small IT teams | Quillon](https://souwerop-lab.github.io/quillon/article-ransomware-readiness-checklist.html)
+- [Audit reports | Quillon](https://souwerop-lab.github.io/quillon/audit-reports.html)
+- [Contact | Quillon](https://souwerop-lab.github.io/quillon/contact.html)
+- [Customers | Quillon](https://souwerop-lab.github.io/quillon/customers.html)
+- [Book a demo | Quillon](https://souwerop-lab.github.io/quillon/demo.html)
+- [Healthcare practices | Quillon](https://souwerop-lab.github.io/quillon/healthcare.html)
+- [Logistics and distribution | Quillon](https://souwerop-lab.github.io/quillon/logistics.html)
+- [Monitoring | Quillon](https://souwerop-lab.github.io/quillon/monitoring.html)
+- [Platform | Quillon](https://souwerop-lab.github.io/quillon/platform.html)
+- [Pricing | Quillon](https://souwerop-lab.github.io/quillon/pricing.html)
+- [Privacy policy | Quillon](https://souwerop-lab.github.io/quillon/privacy.html)
+- [Accounting and law firms | Quillon](https://souwerop-lab.github.io/quillon/professional-services.html)
+- [Resources | Quillon](https://souwerop-lab.github.io/quillon/resources.html)
+- [Response | Quillon](https://souwerop-lab.github.io/quillon/response.html)
+- [Security and compliance | Quillon](https://souwerop-lab.github.io/quillon/security.html)
+- [Solutions | Quillon](https://souwerop-lab.github.io/quillon/solutions.html)
+- [Terms of service | Quillon](https://souwerop-lab.github.io/quillon/terms.html)
+- [Vulnerabilities | Quillon](https://souwerop-lab.github.io/quillon/vulnerabilities.html)
